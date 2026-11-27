@@ -36,3 +36,4 @@ supabase/.temp/
 
 # Local eval harness (see evals/README.md)
 evals/
+referencias/
